@@ -56,19 +56,6 @@ pm.test("Validating the 'AEC' cookie is present", ()=> {
 pm.test("Validating the cookie 'AEC' value is according to expection value", ()=> {
     pm.expect(pm.cookies.get('AEC')).to.be.eql("AZ6Zc-U-s7-AkFrDJGzE0FJo1Ynq-KJtye-D-dP_7-Vynhh7jMvwT2CtWA");
 });
-
-
-
-
-
-
-
-
-
-
-
-
-
 * Object ->
 
 {"Employee": {"Name": "Sharad", "Joining Year": 2024, "Salary": 545500, "Present": true}, {"Name": "Karan", "Joining Year": 2021, "Salary": 55500, "Present": true}, {"Name": "Ravi", "Joining Year": 2022, "Salary": 55440, "Present": true} }
